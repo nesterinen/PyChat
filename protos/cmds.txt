@@ -1,0 +1,3 @@
+C:/Users/20952/AppData/Local/Programs/Python/Python313/python.exe c:/Users/20952/Desktop/pychat/server.py
+
+C:/Users/20952/AppData/Local/Programs/Python/Python313/python.exe c:/Users/20952/Desktop/pychat/client.py
